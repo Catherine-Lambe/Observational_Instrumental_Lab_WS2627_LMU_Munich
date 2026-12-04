@@ -20,7 +20,7 @@ model = outer_body.cut(inner_body)
 slit = ( cq.Workplane("XY")
 .box(20,1.5,5)
 .translate((0,0,1.5))
-.rotate((0,0,0),(0,0,1),200) ) 
+.rotate((0,0,0),(0,0,1),90) ) 
 model = model.cut(slit)
 
 # top
