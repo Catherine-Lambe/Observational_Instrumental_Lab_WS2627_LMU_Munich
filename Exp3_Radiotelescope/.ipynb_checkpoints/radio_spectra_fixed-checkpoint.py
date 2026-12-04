@@ -546,7 +546,8 @@ for FILE in args.FILES:
   #################### plotting spectra #####################
 
   #title=filename  # want to set a different/better title [see below]
-  title = "Calibrated Spectrum of the Hot Absorber [$T_{\\text{absorber,hot}} = 28.0\pm0.5^\circ$C $= 301.15\pm0.50$ K]" 
+  title = "Calibrated Spectrum of the Cold Absorber [$T_{\\text{absorber,cold}} = -3.5\pm0.5^\circ$C $= 269.65\pm0.50$ K]"
+# Hot Absorber [$T_{\\text{absorber,hot}} = 28.0\pm0.5^\circ$C $= 301.15\pm0.50$ K]" 
   title += "\nwith $1/\\alpha_{\\text{max}} =  0.0129\pm0.0012$ K/ADU"
     # "Uncorrected Spectrum of the Cold Absorber [$T_{\\text{absorber,cold}} = -3.5\pm0.5^\circ$C $= 269.65\pm0.50$ K]
   ax.set_title(title)
