@@ -545,7 +545,7 @@ for FILE in args.FILES:
                 
   #################### plotting spectra #####################
 
-  title=filename  
+  title=filename[-7:-4]+" - Flattened Spectrum"
   ax.set_title(title)
 
   if plotTemp==1 :
